@@ -1,6 +1,12 @@
 # Ứng dụng Ký số và Xác thực văn bản (RSA 2048-bit + SHA-256)
 
-Sản phẩm Bài tập lớn học phần **An ninh mạng** — Đề tài 14: *"Xây dựng sản phẩm ký số và xác thực văn bản bằng thuật toán RSA và hàm băm SHA-256"*.
+Sản phẩm Bài tập lớn học phần **An ninh mạng** — Đề tài 14: _"Xây dựng sản phẩm ký số và xác thực văn bản bằng thuật toán RSA và hàm băm SHA-256"_.
+
+- **Nhóm thực hiện:** Nhóm 02 — Lớp `20261IT6070002` (Trường CNTT & Truyền thông, Đại học Công nghiệp Hà Nội)
+
+## Tải và chạy nhanh (Windows `.exe`)
+
+Không cần cài Python — tải trực tiếp tệp `RSADigitalSignature.exe` tại trang [Releases](https://github.com/trandinhbac11/Group02_ANM/releases/latest) và chạy ngay trên Windows.
 
 ## Cấu trúc dự án
 
