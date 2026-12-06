@@ -17,10 +17,11 @@ RSA-Digital-Signature/
 │   ├── theme.py            # Bảng màu & style Dark mode thống nhất
 │   ├── main_window.py      # Màn hình chính (4 chức năng)
 │   ├── key_view.py         # Giao diện Quản lý khóa RSA (2 tab)
-│   ├── sign_view.py        # Giao diện Ký số văn bản (Người 2 phụ trách)
-│   └── verify_view.py      # Giao diện Xác thực chữ ký (Người 2 phụ trách)
+│   ├── sign_view.py        # Giao diện Ký số văn bản
+│   └── verify_view.py      # Giao diện Xác thực chữ ký
 ├── tests/
 │   └── test_core.py        # Kiểm thử đơn vị cho toàn bộ lõi mật mã
+├── assets/                 # Tài nguyên ứng dụng (icon nếu có)
 ├── keys/                   # Thư mục mẫu lưu khóa .pem (không đẩy khóa thật lên Git)
 ├── signatures/             # Thư mục mẫu lưu chữ ký .sig
 └── requirements.txt
@@ -30,7 +31,8 @@ RSA-Digital-Signature/
 
 ```powershell
 # 1. Clone repo và di chuyển vào thư mục dự án
-cd RSA-Digital-Signature
+git clone https://github.com/trandinhbac11/Group02_ANM.git
+cd Group02_ANM
 
 # 2. Tạo và kích hoạt môi trường ảo
 python -m venv .venv
