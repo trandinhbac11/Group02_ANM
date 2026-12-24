@@ -54,9 +54,16 @@ class MainWindow:
         center = tk.Frame(home, bg=BG_MAIN)
         center.pack(expand=True)
 
-        # Biểu tượng khiên bảo mật
-        tk.Label(center, text="🛡️", bg=BG_MAIN, fg=ACCENT_BLUE, font=("Segoe UI", 42)).pack(
-            pady=(0, 8)
+        # Biểu tượng lục giác dấu tích căn giữa tuyệt đối (khớp Hình 2.8, tránh lệch emoji)
+        logo = tk.Canvas(center, width=76, height=76, bg=BG_MAIN, highlightthickness=0)
+        logo.pack(pady=(0, 10))
+        logo.create_polygon(
+            38, 6, 66, 22, 66, 54, 38, 70, 10, 54, 10, 22,
+            outline=ACCENT_BLUE, fill="", width=3.5, joinstyle="round",
+        )
+        logo.create_line(
+            26, 39, 35, 48, 52, 29,
+            fill=ACCENT_BLUE, width=4, capstyle="round", joinstyle="round",
         )
 
         tk.Label(
@@ -81,7 +88,7 @@ class MainWindow:
 
         items = [
             ("🔑", "Quản lý khóa", ACCENT_GOLD, self.show_key_view),
-            ("✍️", "Ký số", ACCENT_BLUE, self.show_sign_view),
+            ("✎", "Ký số", ACCENT_BLUE, self.show_sign_view),
             ("✔", "Xác thực", ACCENT_GREEN, self.show_verify_view),
             ("ℹ", "Giới thiệu", ACCENT_BLUE, self.show_about),
         ]
